@@ -1,12 +1,16 @@
-// import { useState } from 'react'
 import './App.css'
+import Header from './components/Header'
+import Base  from './components/Base'
 
+export default function App() {
 
-  return (
+  return ( 
     <>
-      
+      <Header/>
+      <Base/>
     </>
   )
 
+}
 
-export default App
+  

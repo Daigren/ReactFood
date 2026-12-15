@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap');
+
+:root {
+  --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Golos Text', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    background-color: rgb(9, 17, 29);
+    padding: 0%;
+    margin: 0%;
+
+}
+
+.limeText {
+    color: #C6FF34;
+    border-color: #C6FF34;
+    border-bottom: #C6FF34;
+    border-style:solid ;
+    border-width: 1px;
+}
+
+header {
+    font-family: monospace;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom-color: #919191;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    padding: 10px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.logo {
+    width: 80px;
+}
+
+.basket {
+    width: 50px;
+    padding-right: 10px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    a {
+        color: #b6b6b6;
+        padding-right: 30px;
+        transition: all 0.6s;
+    }
+
+    a:hover {
+        color: white;
+    }
+}
+
+h1 {
+    font-size: 100px;
+    padding: 0%;
+    margin: 0%;
+}
+
+.h1_1 {
+    color: white;
+    font-family: monospace;
+    margin-bottom: -30px;
+}
+
+.h1_2 {
+    color: white;
+    font-family: monospace;
+    margin-bottom: -30px;
+}
+
+.h1_3 {
+    color: #C6FF34;
+    font-family: monospace;
+}
+
+.h1_main {
+    padding: 100px;
+}
+
+.section1 {
+    border-right-color: #919191;
+    border-right-width: 1px;
+    border-right-style: solid;
+    width: 50%;
+}
