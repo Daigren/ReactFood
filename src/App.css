@@ -90,3 +90,108 @@ h1 {
     border-right-style: solid;
     width: 50%;
 }
+
+.mainSection {
+    display: flex;
+    height: 800px;
+}
+
+.scooter {
+    width: 50%;
+}
+
+.login {
+    color: #94489e;
+    border-color: #94489e;
+    border-style: solid;
+    border-width: 2px;
+    padding: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 10px;
+    
+}
+
+.login:hover {
+    color: #cb4fdb;
+    border-color: #cb4fdb;
+}
+
+a {
+    cursor: pointer;
+}
+
+p {
+    color: #c5c5c5;
+    font-family: monospace;
+    font-size: 17px;
+}
+
+.serch {
+    border-color: #707070;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 20px;
+    width: 80%;
+    height: 35px;
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-between;
+
+    img {
+       width: 20px;
+       padding-left: 10px;
+       padding-right: 10px; 
+    }
+
+    button {
+        font-family: monospace;
+        border-style: none;
+        border-radius: 17px;
+        /* height: 30px; */
+        padding: 6px;
+        width: 30%;
+        cursor: pointer;
+        transition: all 0.5s;
+        background-color:#C6FF34
+    }
+
+    button:hover {
+        background-color: #93c419;
+    }
+
+    input {
+        background-color: #91919100;
+        border-style: none;
+        width: 70%;
+        color: white;
+    }
+
+    input:focus {
+        outline: none;
+    }
+}
+
+.glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-30%, -65%); /* или (30%, 65%) в зависимости от нужного сдвига */
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(
+    circle,
+    rgba(99, 102, 241, 0.55) 0%,
+    rgba(99, 102, 241, 0) 70%
+  );
+  filter: blur(70px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+
+.scooterButton {
+    color: white;
+    
+    z-index: 2;
+}

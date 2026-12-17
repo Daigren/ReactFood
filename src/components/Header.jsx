@@ -7,15 +7,16 @@ export default function Header() {
         <header>
             <img src={logo} alt="Logo" className='logo'></img>
             <nav>
-                <a>рестораны</a>
-                <a>продукты</a>
-                <a>экстпресс-доставка</a>
-                <a>стать курьером</a>
+                <a>Рестораны</a>
+                <a>Продукты</a>
+                <a>Экстпресс-доставка</a>
+                <a>Стать курьером</a>
             </nav>
 
             <nav>
                 <img src={basket} alt='basket' className='basket'></img>
-                <a>корзина</a>
+                <a>Корзина</a>
+                <a className='login'>Войти</a>
             </nav>
             
         </header>
