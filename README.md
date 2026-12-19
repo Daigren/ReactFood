@@ -2,4 +2,4 @@
 
 from Gregory
 
-./src\assets\logo.png
+(./client/src/assets/logo.png)
