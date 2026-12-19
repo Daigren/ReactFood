@@ -5,15 +5,20 @@ import * as THREE from 'three';
 
 function InteractiveModel() {
   const groupRef = useRef(null);
-  const { scene } = useGLTF('/scooter.glb');
+  const { scene } = useGLTF('/scooter_2.glb');
 
   useFrame((state, delta) => {
     if (!groupRef.current) return;
 
+    const t = state.clock.elapsedTime;
+
+    groupRef.current.position.y = -0.6 + Math.sin(t * 2) * 0.02;
+    groupRef.current.rotation.z = Math.sin(t * 1.5) * 0.02;
+
     groupRef.current.rotation.y = THREE.MathUtils.damp(
       groupRef.current.rotation.y,
       state.pointer.x * 0.35,
-      1,
+      0.5,
       delta
     );
     groupRef.current.rotation.x = THREE.MathUtils.damp(
