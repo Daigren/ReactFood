@@ -9,6 +9,14 @@
   box-sizing: border-box;
 }
 
+a {
+    cursor: pointer;
+}
+
+button {
+    cursor: pointer;
+}
+
 body {
     background-color: rgb(9, 17, 29);
     padding: 0%;
@@ -36,10 +44,29 @@ header {
     padding: 10px;
     padding-left: 100px;
     padding-right: 100px;
-}
 
-.logo {
-    width: 80px;
+    div {
+        display: flex;
+        align-items: center;
+
+        a {
+            font-family: monospace;
+            font-size: 20px;
+        }
+
+        .React {
+            color: #C6FF34;
+            margin-left: 10px;
+        }
+
+        .Food {
+            color: white;
+        }
+        
+        .logo {
+            width: 60px;
+        }
+    }
 }
 
 .basket {
@@ -97,7 +124,7 @@ h1 {
 
 .mainSection {
     display: flex;
-    height: 800px;
+    height: 1600px;
 }
 
 .scooter {
@@ -119,10 +146,6 @@ h1 {
 .login:hover {
     color: #cb4fdb;
     border-color: #cb4fdb;
-}
-
-a {
-    cursor: pointer;
 }
 
 p {
@@ -155,7 +178,6 @@ p {
         /* height: 30px; */
         padding: 6px;
         width: 30%;
-        cursor: pointer;
         transition: all 0.5s;
         background-color:#C6FF34
     }
@@ -196,7 +218,6 @@ p {
 .scooterButton {
     color: #ffffff;
     white-space: nowrap;
-    cursor: pointer;
 }
 
 .diamondGlass .glass::after {
@@ -215,4 +236,17 @@ p {
     box-shadow:
         inset 0 0 7px 0 rgba(255, 255, 255, 0.32),
         inset 0 0 10px 2px rgba(255, 255, 255, 0.14);
+}
+
+.cart {
+    border-radius: 20px;
+}
+
+.scooterCanvas {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 1;   
 }

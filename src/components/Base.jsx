@@ -1,3 +1,4 @@
+import GlassMainButton from "./GlassMainButton"
 import Scooter from "./Scooter"
 import map_logo from "../assets/map_logo.svg"
 
@@ -5,6 +6,7 @@ export default function Base() {
 
     return (
         <div className="mainSection">
+            <Scooter/>
             <section className="section1">
                 <div className="h1_main">
                     <h1 className="h1_1">БЫСТРАЯ</h1>
@@ -19,11 +21,17 @@ export default function Base() {
                         <button>Заказать доставку →</button>
                     </div>
                 </div>
+
+                <section className="cart">
+                    <article>
+                        
+                    </article>
+                </section>
                 
             </section>
 
             <section className="scooter">
-                <Scooter/>
+                <GlassMainButton/>
             </section>
         </div>
     )

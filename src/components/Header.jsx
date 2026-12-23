@@ -5,7 +5,11 @@ export default function Header() {
 
     return (
         <header>
-            <img src={logo} alt="Logo" className='logo'></img>
+            <div>
+                <img src={logo} alt="Logo" className='logo'></img>
+                <a className='React'>React</a><a className='Food'>Food</a>
+            </div>
+            
             <nav>
                 <a>Рестораны</a>
                 <a>Продукты</a>
